@@ -14,7 +14,7 @@ export default function Home() {
       <div className="absolute inset-0 z-0 opacity-20" 
            style={{ backgroundImage: 'radial-gradient(#94a3b8 2px, transparent 2px)', backgroundSize: '32px 32px' }} />
       
-      <Container className="text-center relative z-10 pt-10">
+      <Container className="text-center relative z-10 pt-10 pb-40">
         <motion.div 
           initial={{ opacity: 0, scale: 0.8, y: 50 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -86,12 +86,11 @@ export default function Home() {
         </motion.div>
       </Container>
 
-      {/* Scroll Down Indicator */}
       <motion.div 
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1, duration: 1 }}
-        className="absolute bottom-6 md:bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 z-10"
+        className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 z-10"
       >
         <span className="text-xs uppercase tracking-widest text-slate-500 font-bold bg-white px-3 py-1 rounded-full border-2 border-slate-900 shadow-[2px_2px_0px_rgba(15,23,42,1)]">Scroll</span>
         <motion.div
