@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Lenis from "lenis";
 import { usePathname } from "next/navigation";
 import { TeacherModeProvider } from "./TeacherModeContext";
+import { PinLock } from "./PinLock";
 
 export function Providers({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -56,7 +57,9 @@ export function Providers({ children }: { children: React.ReactNode }) {
   return (
     <TeacherModeProvider>
       <div className="min-h-full flex flex-col relative z-0">
-        {children}
+        <PinLock>
+          {children}
+        </PinLock>
       </div>
     </TeacherModeProvider>
   );

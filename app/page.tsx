@@ -46,12 +46,42 @@ export default function Home() {
             </p>
           </div>
           
-          <div className="flex justify-center">
+          <div className="flex justify-center mb-16">
             <Button asChild size="lg" className="rounded-xl px-12 h-16 text-xl font-bold tracking-widest uppercase bg-secondary text-slate-900 border-4 border-slate-900 shadow-3d hover:translate-y-1 hover:translate-x-1 hover:shadow-3d-hover hover:bg-amber-400 transition-all duration-200">
               <Link href="/history">
                 Begin Journey
               </Link>
             </Button>
+          </div>
+
+          <div className="flex justify-center pb-20">
+            <div className="bg-white border-4 border-slate-900 rounded-2xl p-6 shadow-[8px_8px_0px_0px_rgba(15,23,42,1)] transform rotate-1 hover:rotate-0 transition-transform text-left max-w-sm w-full relative">
+              <div className="absolute -top-4 -left-4 bg-sky-400 text-slate-900 px-3 py-1 font-black text-xs uppercase tracking-widest border-2 border-slate-900 rounded-lg shadow-[4px_4px_0px_rgba(15,23,42,1)] -rotate-6">
+                Student Details
+              </div>
+              <div className="space-y-2 mt-2 text-sm font-bold text-slate-700">
+                <div className="flex justify-between border-b-2 border-slate-100 pb-1">
+                  <span className="uppercase tracking-wider text-slate-500">Name:</span>
+                  <span className="text-slate-900">Ambreen</span>
+                </div>
+                <div className="flex justify-between border-b-2 border-slate-100 pb-1">
+                  <span className="uppercase tracking-wider text-slate-500">Father Name:</span>
+                  <span className="text-slate-900">Raisuddin</span>
+                </div>
+                <div className="flex justify-between border-b-2 border-slate-100 pb-1">
+                  <span className="uppercase tracking-wider text-slate-500">Enrollment No:</span>
+                  <span className="text-slate-900">D247MAE045</span>
+                </div>
+                <div className="flex justify-between border-b-2 border-slate-100 pb-1">
+                  <span className="uppercase tracking-wider text-slate-500">Email:</span>
+                  <span className="text-slate-900 truncate ml-2">orhanali871@gmail.com</span>
+                </div>
+                <div className="flex justify-between pt-1">
+                  <span className="uppercase tracking-wider text-slate-500">Ph No:</span>
+                  <span className="text-slate-900">8285646416</span>
+                </div>
+              </div>
+            </div>
           </div>
         </motion.div>
       </Container>
@@ -61,7 +91,7 @@ export default function Home() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1, duration: 1 }}
-        className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 z-10"
+        className="absolute bottom-6 md:bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 z-10"
       >
         <span className="text-xs uppercase tracking-widest text-slate-500 font-bold bg-white px-3 py-1 rounded-full border-2 border-slate-900 shadow-[2px_2px_0px_rgba(15,23,42,1)]">Scroll</span>
         <motion.div
